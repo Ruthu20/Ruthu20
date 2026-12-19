@@ -1,16 +1,24 @@
 ## Hi there 👋
+# Hi, I'm Ruthu 👋
 
-<!--
-**Ruthu20/Ruthu20** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Python Full Stack Developer | React & Django
 
-Here are some ideas to get you started:
+Fresher developer building AI-powered web applications. I love turning ideas into working products.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 Featured Project
+### [EchoEats - AI Voice Assistant](https://github.com/Ruthu20/ECHO_EATS_VOICE_ASSISTANT_DJANGO-main)
+Voice-based food ordering web app built during internship using Django, React and Groq AI. Users can search food, add to cart and order using voice commands.
+
+### Diabetic Retinopathy Detection using AI
+College project for transparent diagnosis of diabetic eye disease from retinal images using AI.
+
+## 🛠️ Tech Stack
+**Languages:** Python, JavaScript, HTML, CSS, SQL  
+**Frontend:** React  
+**Backend:** Django, REST API  
+**Database:** SQLite, MySQL  
+**Tools:** Git, GitHub, VS Code, Postman
+
+## 📫 Connect With Me
+- GitHub: [Ruthu20](https://github.com/Ruthu20)
+- Location: Bengaluru, India
