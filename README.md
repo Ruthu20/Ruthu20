@@ -1,24 +1,41 @@
-## Hi there 👋
-# Hi, I'm Ruthu 👋
+<div align="center">
 
-### Python Full Stack Developer | React & Django
+# 👋 Hello, I'm Ruthu
 
-Fresher developer building AI-powered web applications. I love turning ideas into working products.
+### 💡 AI Enthusiast | Python Developer | Problem Solver
 
-## 🚀 Featured Project
-### [EchoEats - AI Voice Assistant](https://github.com/Ruthu20/ECHO_EATS_VOICE_ASSISTANT_DJANGO-main)
-Voice-based food ordering web app built during internship using Django, React and Groq AI. Users can search food, add to cart and order using voice commands.
+*Turning ideas into intelligent applications*
 
-### Diabetic Retinopathy Detection using AI
-College project for transparent diagnosis of diabetic eye disease from retinal images using AI.
+</div>
 
-## 🛠️ Tech Stack
-**Languages:** Python, JavaScript, HTML, CSS, SQL  
-**Frontend:** React  
-**Backend:** Django, REST API  
-**Database:** SQLite, MySQL  
-**Tools:** Git, GitHub, VS Code, Postman
+---
 
-## 📫 Connect With Me
-- GitHub: [Ruthu20](https://github.com/Ruthu20)
-- Location: Bengaluru, India
+## 👩‍💻 About Me
+- 🎓 Student interested in Artificial Intelligence & Machine Learning
+- 🌱 Currently learning Deep Learning and Web Development
+- 💻 I love building real-world projects for healthcare and daily life
+- ⚡ Fun fact: I learn best by building projects
+
+---
+
+## 🏆 My Projects
+
+| Project | Description | Tech |
+|---|---|---|
+| 🩺 [Diabetic Retinopathy Diagnosis](https://github.com/Ruthu20/Transparent-Diagnosis-for-Diabetic-Retinopathy) | AI detection from retinal images | Python, Flask, TensorFlow |
+| 🍽️ [EchoEats](https://github.com/Ruthu20/EchoEats) | Smart food web application | HTML, CSS, JavaScript |
+
+---
+
+## 🧰 Tech Toolbox
+
+`Python` `Machine Learning` `TensorFlow` `Flask` `OpenCV` `HTML` `CSS` `JavaScript` `Git` `GitHub` `MySQL`
+
+---
+
+<div align="center">
+
+### ⭐ Thanks for visiting my profile ⭐
+**Let's connect and build something amazing!**
+
+</div>
